@@ -1,0 +1,24 @@
+title: Bioner
+published: true
+featured: true
+status: none
+role: AI Researcher
+context: Biology named entity recognition research
+date: Nov 2025
+sortDate: 2025-11-01
+summary: >-
+  Named entity recognition for biology texts. Built the CNN baseline for
+  comparative model evaluation and co-wrote the paper.
+tags:
+  - nlp
+  - cnn
+  - research
+highlights: []
+links:
+  github: https://www.kaggle.com/code/vannyaadegunawan/cnn-fer
+approach:
+  - Developed the CNN model used as the baseline for comparative evaluation.
+  - Ran model experiments and evaluation as part of the research process.
+  - Contributed to writing the resulting research paper.
+scenarios: []
+sections: []

@@ -1,0 +1,43 @@
+title: NHPA Claim Fraud Detection
+published: true
+featured: true
+status: none
+role: Data Scientist
+context: DAC 2026 · team of 2
+date: Sep 2026
+sortDate: 2026-09-01
+summary: >-
+  Weighted rank ensemble of Random Forests that ranks health insurance claims by
+  fraud risk to make the most of limited audit capacity.
+tags:
+  - python
+  - scikit-learn
+  - ensemble
+  - fairness
+highlights: []
+links:
+  github: https://github.com/vannya4806/DAC-2.0
+problem: >-
+  Auditors can only review 3 to 7 percent of all claims. Picking them at random
+  wastes most of that capacity on legitimate claims, so the goal was a model
+  that puts the riskiest claims at the top of the list.
+approach:
+  - >-
+    Found 5,361 rows with identical features but different labels, an upper
+    bound on what any model could achieve.
+  - >-
+    Smoothed target encoding for high-cardinality columns (up to 486
+    categories); sparse count columns turned into binary flags.
+  - >-
+    Trained 33 Random Forest configurations with 5-fold stratified CV, then
+    combined the top 10 in a weighted rank ensemble.
+  - >-
+    Checked fairness across gender and age groups before recommending the audit
+    list.
+scenarios: []
+sections:
+  - heading: fairness
+    body: >-
+      Audit share stayed within 1.5 percentage points of population share for
+      every gender and age group. The 60+ group was audited slightly less often
+      (−1.41 pp), flagged as a pattern to discuss rather than hidden.

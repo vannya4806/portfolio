@@ -1,0 +1,30 @@
+title: NasiCare
+published: true
+featured: true
+status: none
+role: AI Engineer & Full-stack Developer
+context: Rice quality detection for the MBG program
+date: Aug 2026
+sortDate: 2026-08-01
+summary: >-
+  iOS app that checks whether cooked rice is still safe to eat, with the
+  classification model running on-device through Edge AI.
+tags:
+  - python
+  - machine-learning
+  - edge-ai
+  - swiftui
+highlights: []
+links:
+  github: https://github.com/vannya4806/NasiCare
+problem: >-
+  Cooked rice served at scale, such as in the Makan Bergizi Gratis (MBG)
+  program, needs a quick way to tell whether it is still suitable to eat.
+approach:
+  - >-
+    Developed the rice classification model using Python and machine learning
+    techniques.
+  - Used an Edge AI approach so the model runs inference directly on the device.
+  - Integrated the model into an iOS app for automated rice quality checks.
+scenarios: []
+sections: []

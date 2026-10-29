@@ -1,0 +1,24 @@
+title: Wakabe
+published: true
+featured: true
+status: none
+role: iOS Engineer & Full-stack Developer
+context: Project @ Apple Developer Academy · team of 6
+date: Jul – Aug 2026
+sortDate: 2026-07-01
+summary: >-
+  IoT-based grading system connecting hardware, a backend server, and an iOS app
+  end to end.
+tags:
+  - iot
+  - backend
+  - swiftui
+highlights: []
+links:
+  github: https://github.com/buahbuahone/vapor
+approach:
+  - Built the iOS app for the IoT-based grading system.
+  - Designed and built the backend server linking the IoT device and the app.
+  - Integrated hardware, backend services, and the mobile app.
+scenarios: []
+sections: []

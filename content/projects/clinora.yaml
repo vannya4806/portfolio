@@ -1,0 +1,21 @@
+title: Clinora
+published: true
+featured: true
+status: award
+role: Project Manager
+context: 'Web Developer Competition · team of 3 '
+date: Sep 2026
+sortDate: 2026-09-01
+summary: >-
+  Clinora is a web-based clinical inventory and supply chain platform that helps
+  healthcare providers manage pharmaceutical and medical supplies in a
+  centralized, structured, and data-driven way.
+tags:
+  - next.js
+highlights: []
+links:
+  github: https://github.com/wildanzhafiri/clinora
+  demo: https://clinora-health.vercel.app
+approach: []
+scenarios: []
+sections: []
