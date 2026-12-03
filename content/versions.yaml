@@ -1,0 +1,55 @@
+ai:
+  headline: AI Engineer
+  bio: >-
+    Computer Science student at Universitas Brawijaya with experience in
+    computer vision, NLP, and machine learning, taking models from
+    experimentation to deployment in real applications.
+  projects:
+    - project: nhpa-claim-fraud-detection
+    - project: nasicare
+    - project: nura
+      summary: >-
+        AI medicine scanning built into an iOS app, alongside medication
+        reminders, health education articles, and medication history.
+    - project: bioner
+  achievements: []
+  certificates: []
+  leadership: []
+ios:
+  headline: iOS Developer
+  bio: >-
+    Building user-facing apps with Swift and SwiftUI across iOS, iPadOS, and
+    watchOS, from UI/UX design to front-end implementation.
+  projects:
+    - project: staraim
+    - project: heace
+    - project: wakabe
+    - project: checkmate
+    - project: nura
+    - project: force-quit
+  achievements:
+    - website-development
+    - uiux-competition
+    - scientific-writing-kti
+  certificates:
+    - product-development-and-management
+  leadership:
+    - head-of-kse-evaluation
+    - vice-chair
+uiux:
+  headline: UI/UX Designer
+  bio: >-
+    Designing user-facing apps in Figma, from user flows to high-fidelity
+    prototypes, with the iOS development skills to build what I design.
+  projects:
+    - project: replate
+    - project: staraim
+    - project: checkmate
+  achievements:
+    - uiux-competition
+    - website-development
+  certificates:
+    - product-development-and-management
+  leadership:
+    - head-of-kse-evaluation
+    - vice-chair

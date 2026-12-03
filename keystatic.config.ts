@@ -10,6 +10,65 @@ const repo = process.env.NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO as
   | `${string}/${string}`
   | undefined;
 
+/** One portfolio version (AI, iOS, UI/UX). Lists are shown in the order given here. */
+const versionFields = (defaultLabel: string) =>
+  fields.object(
+    {
+      headline: fields.text({
+        label: "Headline",
+        description: "One position only, e.g. iOS Developer",
+        defaultValue: defaultLabel,
+      }),
+      bio: fields.text({ label: "Short bio", multiline: true }),
+      cv: fields.file({
+        label: "CV for this version (PDF)",
+        description: "Leave empty to use the CV from Profile.",
+        directory: "public/files",
+        publicPath: "/files/",
+      }),
+      projects: fields.array(
+        fields.object({
+          project: fields.relationship({ label: "Project", collection: "projects" }),
+          summary: fields.text({
+            label: "Card summary for this version (optional)",
+            description: "Leave empty to use the project's own summary.",
+            multiline: true,
+          }),
+        }),
+        {
+          label: "Highlighted projects (in this order)",
+          description: "Leave empty to show every featured project.",
+          itemLabel: (props) => props.fields.project.value ?? "(pick a project)",
+        }
+      ),
+      achievements: fields.array(
+        fields.relationship({ label: "Achievement", collection: "achievements" }),
+        {
+          label: "Achievements (in this order)",
+          description: "Leave empty to show all.",
+          itemLabel: (props) => props.value ?? "(pick one)",
+        }
+      ),
+      certificates: fields.array(
+        fields.relationship({ label: "Certificate", collection: "certificates" }),
+        {
+          label: "Certificates (in this order)",
+          description: "Leave empty to show all.",
+          itemLabel: (props) => props.value ?? "(pick one)",
+        }
+      ),
+      leadership: fields.array(
+        fields.relationship({ label: "Leadership role", collection: "leadership" }),
+        {
+          label: "Leadership (in this order)",
+          description: "Leave empty to show all.",
+          itemLabel: (props) => props.value ?? "(pick one)",
+        }
+      ),
+    },
+    { label: defaultLabel }
+  );
+
 const sortDate = fields.date({
   label: "Sort date",
   description: "Used only to order items (newest first). Not shown on the site.",
@@ -21,7 +80,7 @@ export default config({
   ui: {
     brand: { name: "Portfolio admin" },
     navigation: {
-      Site: ["profile"],
+      Site: ["profile", "versions"],
       Content: ["projects", "experience", "achievements", "certificates", "leadership"],
     },
   },
@@ -61,6 +120,16 @@ export default config({
           label: "Site URL",
           description: "Your live address, e.g. https://vannya.dev (used for link previews).",
         }),
+      },
+    }),
+
+    versions: singleton({
+      label: "Portfolio versions",
+      path: "content/versions",
+      schema: {
+        ai: versionFields("AI Engineer"),
+        ios: versionFields("iOS Developer"),
+        uiux: versionFields("UI/UX Designer"),
       },
     }),
   },

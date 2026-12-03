@@ -10,14 +10,30 @@ type Project = {
   cover: string | null;
   tags: readonly string[];
   highlights: readonly { value: string; label: string }[];
-  links: { github: string | null; figma: string | null; demo: string | null };
+  links: {
+    github: string | null;
+    figma: string | null;
+    demo: string | null;
+    appStore?: string | null;
+  };
 };
 
-export function ProjectCard({ slug, project }: { slug: string; project: Project }) {
+export function ProjectCard({
+  slug,
+  project,
+  query = "",
+}: {
+  slug: string;
+  project: Project;
+  query?: string;
+}) {
+  const href = `/projects/${slug}${query}`;
   const stats = project.highlights.slice(0, 2);
   const showMedia = Boolean(project.cover) || stats.length > 0;
-  const extLink = project.links.github
-    ? { href: project.links.github, label: "github" }
+  const extLink = project.links.appStore
+    ? { href: project.links.appStore, label: "app store" }
+    : project.links.github
+      ? { href: project.links.github, label: "github" }
     : project.links.figma
       ? { href: project.links.figma, label: "figma" }
       : project.links.demo
@@ -47,7 +63,7 @@ export function ProjectCard({ slug, project }: { slug: string; project: Project 
           <span>{project.date}</span>
         </div>
         <h3>
-          <Link href={`/projects/${slug}`}>{project.title}</Link>
+          <Link href={href}>{project.title}</Link>
         </h3>
         {project.status !== "none" && statusLabels[project.status] && (
           <span>
@@ -65,7 +81,7 @@ export function ProjectCard({ slug, project }: { slug: string; project: Project 
           </div>
         )}
         <div className="card-links">
-          <Link href={`/projects/${slug}`}>case study →</Link>
+          <Link href={href}>case study →</Link>
           {extLink && (
             <a href={extLink.href} target="_blank" rel="noopener noreferrer" className="muted">
               {extLink.label} ↗

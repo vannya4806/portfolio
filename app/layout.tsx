@@ -7,7 +7,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 
 export async function generateMetadata(): Promise<Metadata> {
   const profile = await getProfile();
-  const title = `${profile.name} · AI Engineer`;
+  const title = profile.name;
   return {
     metadataBase: profile.siteUrl ? new URL(profile.siteUrl) : undefined,
     title: { default: title, template: `%s · ${profile.name}` },

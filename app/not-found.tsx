@@ -1,17 +1,17 @@
 import "@/styles/globals.css";
 import Link from "next/link";
 import { Header, Footer } from "@/components/SiteChrome";
-import { getCertificates, getProfile } from "@/lib/content";
+import { getProfile, getVersionCertificateFlags } from "@/lib/content";
 
 export const metadata = { title: "Page not found" };
 
 export default async function NotFound() {
-  const [profile, certificates] = await Promise.all([getProfile(), getCertificates()]);
+  const [profile, certificates] = await Promise.all([getProfile(), getVersionCertificateFlags()]);
   const domain = profile.logo || "this-site";
 
   return (
     <>
-      <Header logo={profile.logo || profile.name} showCertificates={certificates.length > 0} />
+      <Header logo={profile.logo || profile.name} certificates={certificates} />
       <main id="main" className="wrap" style={{ padding: "96px 24px", minHeight: "70vh" }}>
         <div style={{ maxWidth: 560, margin: "0 auto" }}>
           <div className="terminal">

@@ -68,6 +68,7 @@ Never commit `.env.local` (it is already in `.gitignore`).
 | Section | What it controls |
 |---|---|
 | Profile | Name, headline, status line, bio, email, GitHub, LinkedIn, CV upload, contact text, site URL |
+| Portfolio versions | The three versions: `/` (AI Engineer), `/ios` (iOS Developer), `/uiux` (UI/UX Designer). Each has its own headline, bio, CV, and the projects, achievements, certificates and leadership it highlights, in order. An empty list shows everything |
 | Projects | Cards and case study pages: role, date, summary, cover image, tags, key metrics, GitHub/Figma/demo/paper/App Store links, problem, approach steps, interactive results, extra sections. Toggles for **Published** and **Featured** |
 | Experience & education | Timeline rows |
 | Achievements | Award cards |

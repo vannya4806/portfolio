@@ -1,13 +1,13 @@
 import "@/styles/globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { Header, Footer } from "@/components/SiteChrome";
-import { getCertificates, getProfile } from "@/lib/content";
+import { getProfile, getVersionCertificateFlags } from "@/lib/content";
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
-  const [profile, certificates] = await Promise.all([getProfile(), getCertificates()]);
+  const [profile, certificates] = await Promise.all([getProfile(), getVersionCertificateFlags()]);
   return (
     <>
-      <Header logo={profile.logo || profile.name} showCertificates={certificates.length > 0} />
+      <Header logo={profile.logo || profile.name} certificates={certificates} />
       <main id="main">{children}</main>
       <Footer name={profile.name} />
       <Analytics />

@@ -2,8 +2,8 @@ title: Heace
 published: true
 featured: true
 status: none
-role: iOS Develoepr
-context: Project @ Apple Developer Academy  · team of 6
+role: iOS Developer
+context: Project @ Apple Developer Academy · team of 6
 date: July 2026
 sortDate: 2026-07-13
 summary: >-
@@ -12,7 +12,7 @@ summary: >-
 tags:
   - Swift
   - Research
-  - 'WatchOS '
+  - watchOS
 highlights: []
 links:
   github: https://github.com/Bryy248/HeatStroke

@@ -1,0 +1,24 @@
+title: StarAim
+published: true
+featured: true
+status: none
+role: UI/UX Designer & Front-End Developer
+context: Final challenge @ Apple Developer Academy · team of 4
+date: Sep – Dec 2026
+sortDate: 2026-12-01
+summary: >-
+  An Apple Watch app that identifies stars when you point your wrist at the
+  sky, then tells you what each object is and its story.
+tags:
+  - SwiftUI
+  - watchOS
+  - Figma
+highlights: []
+links: {}
+approach:
+  - Designed the end-to-end UI/UX for the watchOS app.
+  - Built front-end screens in SwiftUI, including compass calibration and celestial object information.
+  - Ran QA testing before release. The app is live on the App Store.
+  - Showcased at the Pan-Indonesia Graduate Showcase 2026.
+scenarios: []
+sections: []

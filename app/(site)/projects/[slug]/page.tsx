@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getProject, getProjects, statusLabels } from "@/lib/content";
+import { getProject, getProjects, getVersionProjectOrder, statusLabels } from "@/lib/content";
+import { CaseStudyNav } from "@/components/VersionLinks";
 import { ScenarioSwitcher } from "@/components/ScenarioSwitcher";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -41,9 +43,9 @@ export default async function ProjectPage({ params }: Params) {
   const project = await getProject(slug);
   if (!project) notFound();
 
-  const all = await getProjects();
-  const index = all.findIndex((p) => p.slug === slug);
-  const next = all.length > 1 ? all[(index + 1) % all.length] : null;
+  const [all, order] = await Promise.all([getProjects(), getVersionProjectOrder()]);
+  const titles = Object.fromEntries(all.map((p) => [p.slug, p.entry.title]));
+  const navProps = { slug, order, titles };
 
   const links = (Object.keys(linkLabels) as (keyof typeof linkLabels)[])
     .filter((k) => project.links[k])
@@ -62,7 +64,10 @@ export default async function ProjectPage({ params }: Params) {
     <article className="wrap-narrow">
       <header className="case-hero">
         <p className="eyebrow" style={{ marginBottom: 16 }}>
-          <Link href="/#work">← /work</Link> &nbsp;case_study / {slug}
+          <Suspense fallback={<Link href="/#work">← /work</Link>}>
+            <CaseStudyNav {...navProps} part="top" />
+          </Suspense>{" "}
+          &nbsp;case_study / {slug}
         </p>
         <h1>{project.title}</h1>
         {project.status !== "none" && statusLabels[project.status] && (
@@ -161,12 +166,15 @@ export default async function ProjectPage({ params }: Params) {
           className="mono"
           style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, fontSize: 14 }}
         >
-          <Link href="/#work" className="muted">
-            ← all projects
-          </Link>
-          {next && next.slug !== slug && (
-            <Link href={`/projects/${next.slug}`}>next: {next.entry.title} →</Link>
-          )}
+          <Suspense
+            fallback={
+              <Link href="/#work" className="muted">
+                ← all projects
+              </Link>
+            }
+          >
+            <CaseStudyNav {...navProps} part="bottom" />
+          </Suspense>
         </div>
       </section>
     </article>
