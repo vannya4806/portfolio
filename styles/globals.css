@@ -103,12 +103,12 @@ img {
 
 /* Layout */
 .wrap {
-  max-width: 960px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
 }
 .wrap-narrow {
-  max-width: 760px;
+  max-width: 840px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -196,14 +196,14 @@ img {
   line-height: 1.08;
   font-weight: 600;
   letter-spacing: -0.03em;
-  max-width: 760px;
+  max-width:  900px;
 }
 .lead {
   margin: 0 0 32px;
   font-size: 18px;
   line-height: 1.6;
   color: var(--text-2);
-  max-width: 640px;
+  max-width:  720px;
 }
 .socials {
   display: flex;
