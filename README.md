@@ -1,96 +1,54 @@
-# vannya.dev — portfolio
+# Vannya Ade Gunawan — portfolio (v2, "Saliency")
 
-Next.js site with a built-in admin (Keystatic) so you can add projects, certificates and more without touching code.
+Next.js site with a built-in admin (Keystatic). Design: sage background, teal ink, persimmon accent, and an attention-heatmap hero that follows the cursor.
 
-## 1. Run it on your laptop
+## Replace the old site with this one
 
-Requires Node.js 20 or newer.
+Your current project folder already has git and Vercel set up. Keep those, swap the code:
 
-```bash
-npm install
-npm run dev
-```
-
-- Website: http://localhost:3000
-- Admin: http://localhost:3000/keystatic
-
-Locally, the admin saves straight into the `content/` folder. Commit and push those changes like normal code.
-
-## 2. Put it on GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial portfolio"
-```
-
-Create an empty repo on github.com (for example `vannya4806/portfolio`), then:
-
-```bash
-git remote add origin https://github.com/vannya4806/portfolio.git
-git branch -M main
-git push -u origin main
-```
-
-## 3. Deploy on Vercel
-
-1. Go to vercel.com → **Add New → Project** → import the GitHub repo.
-2. Keep the default settings and click **Deploy**.
-
-Your site is live at `your-project.vercel.app`. Every push to `main` redeploys automatically.
-
-## 4. Turn on the online admin (edit from anywhere, even your phone)
-
-This lets `/keystatic` on the live site save changes to GitHub, which then redeploys the site.
-
-1. On your laptop, create a file `.env.local` with:
+1. In your current portfolio folder, delete these old items:
+   `app/`, `components/`, `content/`, `lib/`, `styles/`, `keystatic.config.ts`, `package.json`, `package-lock.json`, `node_modules/`, `.next/`
+   Keep: `.git/`, `.vercel/`, `.env.local` (if you have it), `public/` (you can keep old images).
+2. Copy everything from this zip into that folder (allow it to overwrite).
+3. Install and check:
+   ```bash
+   npm install
+   npm run dev
    ```
-   NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO=vannya4806/portfolio
+   - Site: http://localhost:3000
+   - Admin: http://localhost:3000/keystatic
+4. Test the production build once:
+   ```bash
+   npm run build
    ```
-2. Run `npm run dev` and open http://localhost:3000/keystatic.
-   Keystatic walks you through creating a GitHub App. When it finishes, it adds
-   four values to `.env.local`:
-   `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`,
-   `KEYSTATIC_SECRET`, `NEXT_PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`.
-3. In Vercel → your project → **Settings → Environment Variables**, add all five
-   values from `.env.local`, then redeploy.
-4. In the GitHub App settings (github.com → Settings → Developer settings → GitHub Apps → your app),
-   add this callback URL:
-   `https://YOUR-DOMAIN/api/keystatic/github/oauth/callback`
+5. Publish:
+   ```bash
+   git add -A
+   git commit -m "Portfolio v2: Saliency design"
+   git push
+   ```
+   (or `vercel --prod` if you deploy from the terminal)
 
-Now open `https://YOUR-DOMAIN/keystatic`, sign in with GitHub, edit, and save.
-The site updates about a minute later.
+The content structure changed, so the old `content/` folder from v1 does not work with this version. All the content from the new design is already filled in here.
 
-Never commit `.env.local` (it is already in `.gitignore`).
-
-## What you can edit in the admin
+## What you edit in the admin
 
 | Section | What it controls |
 |---|---|
-| Profile | Name, headline, status line, bio, email, GitHub, LinkedIn, CV upload, contact text, site URL |
-| Portfolio versions | The three versions: `/` (AI Engineer), `/ios` (iOS Developer), `/uiux` (UI/UX Designer). Each has its own headline, bio, CV, and the projects, achievements, certificates and leadership it highlights, in order. An empty list shows everything |
-| Projects | Cards and case study pages: role, date, summary, cover image, tags, key metrics, GitHub/Figma/demo/paper/App Store links, problem, approach steps, interactive results, extra sections. Toggles for **Published** and **Featured** |
-| Experience & education | Timeline rows |
-| Achievements | Award cards |
-| Certificates | Name, issuer, date, image, credential ID, verification link |
-| Leadership | Compact role list |
+| Profile | Name, status line, headline, bio, email, GitHub, LinkedIn, CV file, contact text, site URL |
+| Projects | Card (type, year, one-line text, award badge, filter category, order) and the full case study: label, intro, role, team, timeline, tools, links, What I did, steps, 3 key decisions, results |
+| Experience | Work rows |
+| Education | Education rows |
+| Awards | Rank, title, detail |
+| Certificates | Name, detail, year |
 
 Tips:
-- Empty fields and empty sections are hidden automatically (no certificates yet = no Certificates section).
-- **Sort date** only controls the order (newest first); it is never shown.
-- **Interactive results**: add 2 or more scenarios to a project to get the switchable buttons, like the NHPA audit capacity toggle.
-- Set **Site URL** in Profile once you have your domain, so link previews on LinkedIn and WhatsApp work properly.
+- **Order** decides the position (lower = first). The projects are 10, 20, 30… so you can slot a new one in between, e.g. 25.
+- Empty case-study fields are hidden automatically.
+- **Results** with 2 or more items show switch buttons (like NHPA's 3% / 5% / 7%).
+- **CV:** `public/files/cv.pdf` is your current CV. Upload a new one in Profile → CV and the Download CV buttons use it.
+- Set **Site URL** in Profile to your live address so link previews work.
 
-## Still to fill in
+## Fonts
 
-- LinkedIn URL and CV (Profile)
-- Cover images for NasiCare and Wakabe (Projects)
-- GitHub/Figma links for NasiCare, Bioner and Wakabe
-- Your certificates
-
-## Extras already included
-
-- Custom 404 page
-- Automatic dark mode
-- Vercel Analytics: enable it in the Vercel dashboard (project → Analytics) to see visitors
-- Link preview image generated from your profile
+Fonts are bundled with the site (Instrument Serif, Inter Tight, JetBrains Mono via Fontsource), so nothing loads from Google at build time.

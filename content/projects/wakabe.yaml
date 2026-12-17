@@ -1,24 +1,40 @@
-title: Wakabe
+title: WaKaBe
 published: true
-featured: true
-status: none
-role: Full-Stack & iOS Developer
-context: Project @ Apple Developer Academy · team of 6
-date: Jul – Aug 2026
-sortDate: 2026-07-01
-summary: >-
-  IoT-based grading system connecting hardware, a backend server, and an iPadOS app
-  end to end.
-tags:
-  - iot
-  - backend
-  - swiftui
-highlights: []
-links:
-  github: https://github.com/buahbuahone/vapor
-approach:
-  - Built the iPadOS app for the IoT-based grading system.
-  - Designed and built the backend server linking the IoT device and the app.
-  - Integrated hardware, backend services, and the mobile app.
-scenarios: []
-sections: []
+order: 80
+category: software
+kind: IoT · Backend
+year: '2026'
+summary: Built the Vapor backend and iOS front end for an IoT citrus-grading device.
+award: ''
+caseLabel: IoT · Apple Developer Academy
+intro: An IoT device that grades citrus fruit, supported by a backend and an iOS app.
+role: Backend & Front-end Developer
+team: ''
+timeline: '2026'
+tools: Swift, Vapor, SwiftUI, REST API
+links: []
+whatIDid: 'I wrote all of the software outside the IoT device: the Vapor backend and the app front end. It was my first project with Vapor.'
+steps:
+- title: Built the backend
+  body: Developed the server in Vapor, picking up the framework for this project.
+- title: Connected device and app
+  body: Designed the API that delivers grading results from the device to the app.
+- title: Built the app front end
+  body: Implemented the designs as the screens users interact with.
+decisions:
+- question: Which backend?
+  contextLabel: Options
+  context: A separate backend language or Swift on the server.
+  chose: Vapor
+  why: Swift on both server and app, so one language across the stack.
+- question: How does device data reach the app?
+  contextLabel: Options
+  context: Device to app directly, or through a server.
+  chose: Through a backend API between the device and the app
+  why: It keeps hardware and app independent of each other.
+- question: How to keep it maintainable?
+  contextLabel: Found
+  context: Hardware, server and app all meet in one flow.
+  chose: Clear, simple endpoints for each part of the grading flow
+  why: Issues are easier to trace when something goes wrong.
+results: []

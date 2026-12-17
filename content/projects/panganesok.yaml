@@ -1,0 +1,40 @@
+title: PanganEsok
+published: true
+order: 20
+category: ai
+kind: Forecasting
+year: '2026'
+summary: Built a forecasting pipeline that flags food price surges early, with a demo site for local governments and residents.
+award: ''
+caseLabel: Machine learning · ML Solution Challenge 2026
+intro: An early-warning system that flags food price surges before they happen.
+role: ML Engineer
+team: 2 people
+timeline: '2026'
+tools: Python, pandas, NumPy, scikit-learn, Google Colab, HTML, CSS, JavaScript
+links: []
+whatIDid: My teammate handled data collection, cleaning and analysis. I built the modelling pipeline, compared and evaluated the models, and developed the demo site.
+steps:
+- title: Built the forecasting pipeline
+  body: Combined price history with the holiday calendar and the rupiah exchange rate for 6 commodities in production-centre regions.
+- title: Compared and evaluated models
+  body: Benchmarked several models under the same evaluation setup and selected the best performer.
+- title: Developed the demo site
+  body: A static site with separate views for local governments and residents, driven by the model's output.
+decisions:
+- question: Which factors predict a price surge?
+  contextLabel: Found
+  context: Food prices react to more than their own history.
+  chose: Price history plus the holiday calendar and the rupiah exchange rate, for 6 commodities in production-centre regions
+  why: Holidays and the exchange rate push food prices, and a focused scope kept the model reliable.
+- question: Which model?
+  contextLabel: Options
+  context: Several forecasting models.
+  chose: Compared them on the same evaluation metrics and kept the best performer
+  why: The choice had to be backed by results, not preference.
+- question: Who sees the warning?
+  contextLabel: Options
+  context: One view for everyone, or separate views.
+  chose: Separate views for local government and residents
+  why: Officials need detail to act, residents need a simple signal.
+results: []

@@ -1,0 +1,40 @@
+title: Checkmate
+published: true
+order: 130
+category: other
+kind: UI/UX design
+year: '2026'
+summary: Designed a complete chess-learning app for beginners in Sketch, from user flow to final screens.
+award: ''
+caseLabel: UI/UX design · Apple Developer Academy
+intro: An app design that teaches beginners how chess pieces move.
+role: UI/UX Designer
+team: Solo
+timeline: '2026'
+tools: Sketch
+links: []
+whatIDid: I designed the entire app independently in Sketch.
+steps:
+- title: Defined the target user
+  body: Focused on beginners who have not yet learned how the pieces move.
+- title: Structured the flow
+  body: One piece at a time, in short steps that build on each other.
+- title: Designed the screens
+  body: Every screen in Sketch, from the first lesson to the last.
+decisions:
+- question: Who is the target user?
+  contextLabel: Found
+  context: The first hurdle in chess is learning how each piece moves.
+  chose: Chess beginners
+  why: They need the most guidance and gain the most from it.
+- question: How to keep learning engaging?
+  contextLabel: Options
+  context: One long lesson or short steps.
+  chose: One piece at a time, through short, playful steps
+  why: Small, frequent wins keep beginners motivated.
+- question: How to keep it simple?
+  contextLabel: Found
+  context: Too much information at once overwhelms beginners.
+  chose: One idea per screen with clear feedback
+  why: Less to process makes learning less intimidating.
+results: []

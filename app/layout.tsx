@@ -1,33 +1,35 @@
-import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import "@/styles/globals.css";
+import type { Metadata } from "next";
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
+import "@fontsource/inter-tight/latin-400.css";
+import "@fontsource/inter-tight/latin-500.css";
+import "@fontsource/inter-tight/latin-600.css";
+import "@fontsource/jetbrains-mono/latin-400.css";
+import { Analytics } from "@vercel/analytics/next";
 import { getProfile } from "@/lib/content";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const profile = await getProfile();
-  const title = profile.name;
+  const p = await getProfile();
+  const title = `${p.name} · ${p.headline}`;
   return {
-    metadataBase: profile.siteUrl ? new URL(profile.siteUrl) : undefined,
-    title: { default: title, template: `%s · ${profile.name}` },
-    description: profile.headline,
-    openGraph: { title, description: profile.headline, type: "website" },
-    twitter: { card: "summary_large_image", title, description: profile.headline },
+    metadataBase: p.siteUrl ? new URL(p.siteUrl) : undefined,
+    title: { default: title, template: `%s · ${p.name}` },
+    description: p.bio || p.headline,
+    openGraph: { title, description: p.bio || p.headline, type: "website" },
   };
 }
 
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fafaf9" },
-    { media: "(prefers-color-scheme: dark)", color: "#0c0c0d" },
-  ],
-};
+export const viewport = { themeColor: "#e6ebe3" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${mono.variable}`}>
-      <body>{children}</body>
+    <html lang="en">
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

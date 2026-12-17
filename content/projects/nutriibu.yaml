@@ -1,0 +1,40 @@
+title: NutriIbu
+published: true
+order: 140
+category: other
+kind: UI/UX design · KTI
+year: '2025'
+summary: Designed the UI/UX for a generative AI app that improves maternal health literacy to help prevent stunting.
+award: 2nd place · KTI Hology 8.0
+caseLabel: UI/UX design · KTI Hology 8.0
+intro: A generative AI app concept that improves digital health literacy to help prevent stunting.
+role: UI/UX Designer
+team: 2 people
+timeline: August 2025
+tools: Figma
+links: []
+whatIDid: I designed the complete UI/UX of the app while my teammate wrote the paper.
+steps:
+- title: Defined the users
+  body: Focused on mothers and their questions about child nutrition.
+- title: Designed the flows
+  body: Mapped how users ask questions and receive answers from the AI assistant.
+- title: Designed the screens
+  body: Every screen in the app, built on simple, familiar patterns.
+decisions:
+- question: Who is the target user?
+  contextLabel: Found
+  context: Stunting prevention starts with daily nutrition at home.
+  chose: Mothers
+  why: They make daily nutrition decisions for their children.
+- question: What is the core feature?
+  contextLabel: Options
+  context: Articles to read, or answers on demand.
+  chose: A generative AI assistant for health and nutrition questions
+  why: On-demand answers in plain language.
+- question: How to keep it easy to use?
+  contextLabel: Found
+  context: Users have very different levels of tech experience.
+  chose: Plain language and simple, familiar layouts
+  why: The app has to work for users of every experience level.
+results: []

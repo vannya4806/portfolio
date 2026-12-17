@@ -1,24 +1,39 @@
 title: StarAim
 published: true
-featured: true
-status: none
-role: UI/UX Designer & Front-End Developer
-context: Final challenge @ Apple Developer Academy · team of 4
-date: Sep – Dec 2026
-sortDate: 2026-12-01
-summary: >-
-  An Apple Watch app that identifies stars when you point your wrist at the
-  sky, then tells you what each object is and its story.
-tags:
-  - SwiftUI
-  - watchOS
-  - Figma
-highlights: []
-links: {}
-approach:
-  - Designed the end-to-end UI/UX for the watchOS app.
-  - Built front-end screens in SwiftUI, including compass calibration and celestial object information.
-  - Ran QA testing before release. The app is live on the App Store.
-  - Showcased at the Pan-Indonesia Graduate Showcase 2026.
-scenarios: []
-sections: []
+order: 100
+category: software
+kind: watchOS
+year: '2026'
+summary: Led UI/UX and front-end development for an Apple Watch astronomy app, released on the App Store.
+caseLabel: watchOS · Apple Developer Academy
+intro: An Apple Watch app for learning about the stars you point at.
+role: UI/UX Lead & Front-end Developer
+team: 4 people
+timeline: '2026'
+tools: Swift, SwiftUI, watchOS, Core Motion, Core Location, Figma
+links: []
+whatIDid: In a team of four, I led UI/UX and developed part of the front end, through to the app's release on the App Store.
+steps:
+- title: Led the UI/UX
+  body: Designed the flow from pointing at a star to reading its Story.
+- title: Developed front-end screens
+  body: Built screens including compass calibration and object information.
+- title: Tested and shipped
+  body: Ran front-end QA until the app was released on the App Store.
+decisions:
+- question: Why Apple Watch?
+  contextLabel: Found
+  context: Users need to aim at the sky.
+  chose: Users aim with the arm wearing the watch
+  why: The wrist becomes a natural pointer.
+- question: How to fit star info on a tiny screen?
+  contextLabel: Options
+  context: Show info first, or point first.
+  chose: Point first, then open the info, in a shareable Story format
+  why: The star is already in view when its info appears.
+- question: How to ensure accuracy?
+  contextLabel: Found
+  context: An uncalibrated compass points at the wrong star.
+  chose: Required compass calibration before each session
+  why: Pointing at the wrong star would mean showing the wrong information.
+results: []

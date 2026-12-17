@@ -1,24 +1,40 @@
 title: Checkmate
 published: true
-featured: true
-status: none
-role: UI UX Designer & Front End iOS Developer
-context: Project @ Apple Developer Academy · team of 5
-date: May 2026
-sortDate: 2026-05-05
-summary: >
-  An iOS app that teaches beginners how every chess piece moves through short,
-  playful challenges instead of rulebooks.
-tags:
-  - UI UX Designer
-  - Front End Development
-  - Swift UI
-  - Figma
-highlights: []
-links:
-  github: https://github.com/LukasMystic/CheckMate
-  figma: >-
-    https://www.figma.com/design/IoKkCVuuHHDTpqKWw4Lzmg/Challange-2---Chess?t=I7iYu3fjprMEh2r1-0
-approach: []
-scenarios: []
-sections: []
+order: 110
+category: software
+kind: iOS
+year: '2026'
+summary: Designed the interface and built the SwiftUI front end for an iOS app that teaches chess to beginners.
+award: ''
+caseLabel: iOS · Apple Developer Academy
+intro: An iOS app that teaches beginners how chess pieces move.
+role: UI/UX & Front-end Developer
+team: 5 people
+timeline: '2026'
+tools: Swift, SwiftUI, Figma
+links: []
+whatIDid: In a team of five, I designed the UI and developed the front end.
+steps:
+- title: Designed the UI
+  body: Created the screens for learning how each piece moves.
+- title: Developed the front end
+  body: Implemented the designs as reusable SwiftUI components.
+- title: Coordinated front-end work
+  body: Divided screens across the team so five developers could build in parallel.
+decisions:
+- question: How to make moves easy to learn?
+  contextLabel: Options
+  context: Explain the rules, or show them.
+  chose: Show where a piece can go as soon as it’s selected
+  why: Beginners learn faster by seeing it than by reading rules.
+- question: How to structure the front end?
+  contextLabel: Found
+  context: Many screens share the same pieces.
+  chose: Turned the designs into reusable SwiftUI components
+  why: Consistent screens and faster iteration.
+- question: How to collaborate in a team of five?
+  contextLabel: Found
+  context: Five developers in one codebase risk conflicts.
+  chose: Split front-end work by screen or feature
+  why: Everyone could work in parallel without merge conflicts.
+results: []

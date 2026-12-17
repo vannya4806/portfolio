@@ -1,0 +1,40 @@
+title: Sentiment Analysis on Universitas Brawijaya
+published: true
+order: 50
+category: ai
+kind: NLP
+year: '2025'
+summary: Built an end-to-end sentiment analysis pipeline on tweets about Universitas Brawijaya, from data collection to results.
+award: ''
+caseLabel: NLP · MLOps project
+intro: An analysis of public sentiment about Universitas Brawijaya on Twitter.
+role: ML Engineer
+team: 2 people
+timeline: '2025'
+tools: Python, pandas, Tweet Harvest, Sastrawi, scikit-learn, Matplotlib
+links: []
+whatIDid: The project was split between MLOps and ML engineering. As the ML engineer, I covered everything from collecting tweets to delivering the sentiment results.
+steps:
+- title: Collected the data
+  body: Scraped tweets about Universitas Brawijaya from Twitter.
+- title: Preprocessed the text
+  body: Removed links and mentions and normalised informal Indonesian.
+- title: Modelled the sentiment
+  body: Compared sentiment models and summarised the overall public opinion.
+decisions:
+- question: Which data source?
+  contextLabel: Found
+  context: Opinions about the university are spread across social media.
+  chose: Tweets about Universitas Brawijaya, scraped from Twitter
+  why: It captures genuine public opinion in people's own words.
+- question: How to preprocess the text?
+  contextLabel: Found
+  context: Tweets are full of links, mentions and informal language.
+  chose: Removed noise like links and mentions and normalised informal language
+  why: Clean input gives the model a fair basis for learning.
+- question: Which model?
+  contextLabel: Options
+  context: Several sentiment models.
+  chose: Compared them on the same metrics and kept the best
+  why: The final choice is backed by evaluation, not preference.
+results: []

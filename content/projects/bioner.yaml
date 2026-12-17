@@ -1,24 +1,40 @@
 title: Bioner
 published: true
-featured: true
-status: none
+order: 40
+category: ai
+kind: NLP
+year: '2025'
+summary: Developed the CNN baseline for a comparison of biology NER models and co-authored the paper.
+award: ''
+caseLabel: NLP research
+intro: Named entity recognition for biology texts.
 role: AI Researcher
-context: Biology named entity recognition research
-date: Nov 2025
-sortDate: 2025-11-01
-summary: >-
-  Named entity recognition for biology texts. Built the CNN baseline for
-  comparative model evaluation and co-wrote the paper.
-tags:
-  - nlp
-  - cnn
-  - research
-highlights: []
-links:
-  github: https://www.kaggle.com/code/vannyaadegunawan/cnn-fer
-approach:
-  - Developed the CNN model used as the baseline for comparative evaluation.
-  - Ran model experiments and evaluation as part of the research process.
-  - Contributed to writing the resulting research paper.
-scenarios: []
-sections: []
+team: ''
+timeline: November 2025
+tools: Python, TensorFlow, scikit-learn
+links: []
+whatIDid: I developed the CNN model that served as the baseline for the comparison, ran the experiments and evaluation, and co-authored the paper.
+steps:
+- title: Developed the CNN baseline
+  body: The reference model every other approach was measured against.
+- title: Ran the experiments
+  body: Trained and evaluated each model on the same data and setup.
+- title: Co-authored the paper
+  body: Wrote up the methodology and results with the team.
+decisions:
+- question: Which baseline?
+  contextLabel: Options
+  context: Several possible reference models.
+  chose: A CNN
+  why: A well-established reference point makes gains from other models easy to see.
+- question: How to ensure a fair comparison?
+  contextLabel: Found
+  context: Different setups can hide real differences between models.
+  chose: Every model used the same data and evaluation setup
+  why: Differences in results should come from the model, not the setup.
+- question: How to evaluate results?
+  contextLabel: Options
+  context: Plain accuracy or metrics built for NER.
+  chose: Metrics that suit NER
+  why: Entity types are imbalanced, so accuracy alone would be misleading.
+results: []

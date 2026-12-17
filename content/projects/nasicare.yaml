@@ -1,30 +1,40 @@
 title: NasiCare
 published: true
-featured: true
-status: none
+order: 30
+category: ai
+kind: Edge AI
+year: '2026'
+summary: Trained a rice-safety classifier and deployed it on-device in an iOS app.
+award: ''
+caseLabel: Edge AI · iOS
+intro: An iOS app that checks whether cooked rice is still safe to eat, built for the MBG program.
 role: AI Engineer & Full-stack Developer
-context: Rice quality detection for the MBG program
-date: Aug 2026
-sortDate: 2026-08-01
-summary: >-
-  iOS app that checks whether cooked rice is still safe to eat, with the
-  classification model running on-device through Edge AI.
-tags:
-  - python
-  - machine-learning
-  - edge-ai
-  - swiftui
-highlights: []
-links:
-  github: https://github.com/vannya4806/NasiCare
-problem: >-
-  Cooked rice served at scale, such as in the Makan Bergizi Gratis (MBG)
-  program, needs a quick way to tell whether it is still suitable to eat.
-approach:
-  - >-
-    Developed the rice classification model using Python and machine learning
-    techniques.
-  - Used an Edge AI approach so the model runs inference directly on the device.
-  - Integrated the model into an iOS app for automated rice quality checks.
-scenarios: []
-sections: []
+team: ''
+timeline: August 2026
+tools: Python, Core ML, Swift, SwiftUI
+links: []
+whatIDid: I trained the rice classification model and built the iOS app that runs it entirely on the device.
+steps:
+- title: Trained the classifier
+  body: Developed the rice classification model in Python.
+- title: Optimised for on-device use
+  body: Converted and compressed the model so it runs on the phone with Edge AI.
+- title: Built the iOS app
+  body: Integrated the model into the camera flow so users get a result in seconds.
+decisions:
+- question: Where should the model run?
+  contextLabel: Options
+  context: On a server or on the phone.
+  chose: On the phone, with Edge AI
+  why: Instant results, with no dependence on a server.
+- question: Which model?
+  contextLabel: Options
+  context: Several lightweight image classifiers.
+  chose: The best balance of accuracy and size
+  why: It had to run smoothly on an iPhone.
+- question: How should the result be shown?
+  contextLabel: Options
+  context: Raw model output or a simple verdict.
+  chose: A clear, simple verdict in the app
+  why: Users need a quick decision, not raw model output.
+results: []

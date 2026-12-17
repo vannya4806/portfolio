@@ -1,0 +1,40 @@
+title: Mental Health Detection from Tweets
+published: true
+order: 60
+category: ai
+kind: NLP · KTI
+year: '2025'
+summary: Developed an end-to-end pipeline that detects mental health signals in tweets, from data collection to model training.
+award: 3rd place · KTI Gematik 2025
+caseLabel: NLP · KTI Gematik 2025
+intro: Detecting signs of mental health issues in tweets with sentiment analysis.
+role: ML Engineer
+team: 2 people
+timeline: '2025'
+tools: Python, pandas, Tweet Harvest, Sastrawi, scikit-learn, TensorFlow
+links: []
+whatIDid: I wrote all of the code, from data collection and cleaning to model training, while my teammate wrote the paper.
+steps:
+- title: Built the dataset
+  body: Collected tweets and processed them into a clean, consistent dataset.
+- title: Trained and compared models
+  body: Trained candidate models and selected the best on the chosen metrics.
+- title: Delivered results for the paper
+  body: Provided the model results and analysis used in the paper.
+decisions:
+- question: How to prepare the data?
+  contextLabel: Found
+  context: Model quality depends on the data going in.
+  chose: Built the full pipeline from scraping to cleaning before any modelling
+  why: A clean, consistent dataset comes first.
+- question: Which model?
+  contextLabel: Options
+  context: Several candidate models.
+  chose: Compared them on the chosen evaluation metrics and kept the best
+  why: The results, not habit, determined the model.
+- question: How to evaluate?
+  contextLabel: Options
+  context: Overall accuracy or per-class detection.
+  chose: Looked beyond accuracy to how well each class is detected
+  why: For mental health, missing a real case matters more than overall accuracy.
+results: []

@@ -1,0 +1,40 @@
+title: The Greatest Dungeon Developer
+published: true
+order: 120
+category: other
+kind: Unity game
+year: '2026'
+summary: Designed and developed a dungeon-building sandbox game in Unity as a solo developer.
+award: ''
+caseLabel: Unity game · Apple Developer Academy
+intro: A sandbox game in which players build a dungeon to stop a hero from reaching the treasure chest.
+role: Solo developer
+team: Solo
+timeline: '2026'
+tools: Unity, C#, NavMesh, URP
+links: []
+whatIDid: I designed and developed the entire game on my own, with most of the work in Unity scripting.
+steps:
+- title: Built the placement system
+  body: A grid in which each tile holds a floor, a wall and a wall decoration.
+- title: Implemented hero pathfinding
+  body: The hero navigates with a NavMesh that is rebuilt after every change.
+- title: Added traps and game modes
+  body: Trap zones, fire floors and monsters, plus separate build and play modes.
+decisions:
+- question: What is the core mechanic?
+  contextLabel: Options
+  context: A fixed puzzle or an open sandbox.
+  chose: The player builds the dungeon, and an AI hero tries to reach the chest
+  why: Open-ended play gives players freedom instead of a single solution.
+- question: How does the hero navigate?
+  contextLabel: Found
+  context: The layout changes every time the player builds.
+  chose: Pathfinding recalculated after every change the player makes
+  why: The hero always responds to the current layout.
+- question: How to deliver as a solo developer?
+  contextLabel: Found
+  context: One person, limited time.
+  chose: Started from a template and an asset pack
+  why: More time for the core gameplay systems.
+results: []

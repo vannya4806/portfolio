@@ -1,0 +1,40 @@
+title: Hak Kita
+published: true
+order: 90
+category: software
+kind: Web app
+year: '2026'
+summary: Led a three-person team as project manager for a web development competition, from proposal to final submission.
+award: ''
+caseLabel: Web development · competition
+intro: A website that helps people find the public rights and services they are eligible for.
+role: Project Manager
+team: 3 people
+timeline: '2026'
+tools: Figma, Notion, Google Workspace
+links: []
+whatIDid: As project manager, I wrote the proposal, defined the scope and kept the team on schedule.
+steps:
+- title: Wrote the proposal
+  body: Translated the idea and its features into the competition proposal.
+- title: Planned scope and tasks
+  body: Prioritised the features and divided the work across the team.
+- title: Managed delivery
+  body: Set milestones and tracked progress to meet the deadline.
+decisions:
+- question: Which features to prioritise?
+  contextLabel: Options
+  context: Many possible features for the time available.
+  chose: Explore rights, check eligibility, register for services, and see where money goes
+  why: They fit the competition theme of public transparency.
+- question: How to split the work?
+  contextLabel: Found
+  context: Each member has different strengths.
+  chose: Assigned tasks by each member’s strengths
+  why: Faster progress and better quality.
+- question: How to meet the deadline?
+  contextLabel: Found
+  context: Problems tend to surface late.
+  chose: Broke the work into milestones and checked progress regularly
+  why: Issues surface early instead of on the last day.
+results: []

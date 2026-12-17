@@ -1,0 +1,40 @@
+title: Data Slayer 4.0
+published: true
+order: 70
+category: ai
+kind: Computer vision
+year: '2026'
+summary: Developed a computer vision model that detects exam cheating in video footage.
+award: ''
+caseLabel: Computer vision · Kaggle competition
+intro: Detecting exam cheating in video footage, for the Data Slayer 4.0 machine learning competition.
+role: ML Engineer
+team: 2 people
+timeline: '2026'
+tools: Python, PyTorch, OpenCV, Kaggle
+links: []
+whatIDid: In a team of two, I owned the full modelling pipeline, from converting video into training data to the final predictions.
+steps:
+- title: Extracted frames from video
+  body: Sampled frames from each video to build the training data.
+- title: Trained and compared models
+  body: Benchmarked computer vision models against the competition metric.
+- title: Optimised the pipeline
+  body: Kept the full run within 3 hours and adopted only changes that improved validation scores.
+decisions:
+- question: How to represent the video?
+  contextLabel: Options
+  context: Full videos or sampled frames.
+  chose: Sampled frames from each video
+  why: Easier to train on, and it fits the competition's time limit.
+- question: Which model?
+  contextLabel: Options
+  context: Several computer vision models.
+  chose: Compared them on the competition metric and kept the best
+  why: The leaderboard metric is what determines the ranking.
+- question: How to tune the pipeline?
+  contextLabel: Found
+  context: Small changes can help or hurt.
+  chose: Iterated on preprocessing and settings, validating each change
+  why: Only changes that improved results were kept.
+results: []

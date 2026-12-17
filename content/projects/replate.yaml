@@ -1,23 +1,40 @@
 title: Replate
 published: true
-featured: true
-status: award
-role: ' UI/UX Designer'
-context: UI/UX Competition · team of 2
-date: July 2026
-sortDate: 2026-07-01
-summary: >-
-  UI/UX Design of the solutions for the food waste by helping users to keep
-  track and solving the problem of not understanding the foods that they have in
-  fridge
-tags:
-  - Figma
-  - UI UX
-  - Presentation UI UX
-highlights: []
-links:
-  figma: >-
-    https://www.figma.com/design/WCC1RUGLZPZk3Y1DCZSRJ7/Lomba?node-id=152-380&t=n30W6KuK08c1iGVq-1
-approach: []
-scenarios: []
-sections: []
+order: 150
+category: other
+kind: UI/UX design
+year: '2026'
+summary: Designed the end-to-end UI/UX for a competition app, from user flows to final screens.
+award: 2nd place · Pekan IT UNISKA
+caseLabel: UI/UX design · Pekan IT UNISKA 2026
+intro: ''
+role: UI/UX Designer
+team: 2 people
+timeline: July 2026
+tools: Figma
+links: []
+whatIDid: I owned the complete UI/UX design, working alongside my teammate as project manager.
+steps:
+- title: Identified the pain point
+  body: Started from the users' core problem before designing anything.
+- title: Mapped the main flow
+  body: Kept the path to the main task as short as possible.
+- title: Designed the screens
+  body: Applied one consistent visual system across every screen.
+decisions:
+- question: Where to start?
+  contextLabel: Found
+  context: A design can look polished and still miss the real problem.
+  chose: The users’ main pain point
+  why: The design should solve a real problem first.
+- question: How to structure the flow?
+  contextLabel: Options
+  context: Many features up front, or a short main path.
+  chose: The shortest path to the main task
+  why: Fewer steps, fewer drop-offs.
+- question: How to build trust?
+  contextLabel: Found
+  context: Inconsistent screens feel unreliable.
+  chose: A consistent, clean visual system
+  why: Consistency makes an app feel dependable.
+results: []

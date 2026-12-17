@@ -1,43 +1,75 @@
 title: NHPA Claim Fraud Detection
 published: true
-featured: true
-status: none
-role: Data Scientist
-context: DAC 2026 · team of 2
-date: Sep 2026
-sortDate: 2026-09-01
-summary: >-
-  Weighted rank ensemble of Random Forests that ranks health insurance claims by
-  fraud risk to make the most of limited audit capacity.
-tags:
-  - python
-  - scikit-learn
-  - ensemble
-  - fairness
-highlights: []
+order: 10
+category: ai
+kind: Machine learning
+year: '2026'
+summary: 'Owned the modelling for a fraud-risk ranking of health insurance claims: feature engineering, model selection and evaluation.'
+award: ''
+caseLabel: Machine learning · DAC 2026
+intro: A model that ranks health insurance claims by fraud risk, so auditors with capacity for only 3 to 7 percent of claims review the most likely fraud first.
+role: ML Engineer
+team: 2 people
+timeline: June – July 2026
+tools: Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn
 links:
-  github: https://github.com/vannya4806/DAC-2.0
-problem: >-
-  Auditors can only review 3 to 7 percent of all claims. Picking them at random
-  wastes most of that capacity on legitimate claims, so the goal was a model
-  that puts the riskiest claims at the top of the list.
-approach:
-  - >-
-    Found 5,361 rows with identical features but different labels, an upper
-    bound on what any model could achieve.
-  - >-
-    Smoothed target encoding for high-cardinality columns (up to 486
-    categories); sparse count columns turned into binary flags.
-  - >-
-    Trained 33 Random Forest configurations with 5-fold stratified CV, then
-    combined the top 10 in a weighted rank ensemble.
-  - >-
-    Checked fairness across gender and age groups before recommending the audit
-    list.
-scenarios: []
-sections:
-  - heading: fairness
-    body: >-
-      Audit share stayed within 1.5 percentage points of population share for
-      every gender and age group. The 60+ group was audited slightly less often
-      (−1.41 pp), flagged as a pattern to discuss rather than hidden.
+- label: GitHub
+  url: https://github.com/vannya4806/DAC-2.0
+whatIDid: 'In a team of two, my teammate led exploratory analysis and data cleaning. I owned the modelling: feature engineering, model selection and the full evaluation.'
+steps:
+- title: Engineered the features
+  body: Smoothed target encoding for columns with up to 486 categories; very sparse count columns turned into yes/no flags.
+- title: Picked the model
+  body: Trained 33 Random Forest setups with 5-fold stratified CV, then combined the best 10 in a weighted rank ensemble.
+- title: Evaluated the results
+  body: Measured precision, recall and lift at each audit capacity, and compared audit rates across gender and age groups.
+decisions:
+- question: How to handle columns with hundreds of categories?
+  contextLabel: Options
+  context: One-hot encoding, label encoding, smoothed target encoding.
+  chose: Smoothed target encoding
+  why: It gave the best results and kept each category’s real fraud rate in the numbers, without adding hundreds of mostly empty columns. Smoothing kept rare categories from skewing it.
+- question: Which ensemble to trust?
+  contextLabel: Options
+  context: Simple average, rank average, weighted rank.
+  chose: Weighted rank of the top 10 Random Forests
+  why: It scored best in cross-validation and on the leaderboard, and a ranking is exactly what the audit list needs.
+- question: Is the audit list fair to every group?
+  contextLabel: Found
+  context: Audit rates stayed within 1.5 percentage points across gender and age. The 60+ group was audited slightly less often (−1.41 pp).
+  chose: Reported the 60+ gap openly as a point for discussion
+  why: Audit lists affect real people, so even a small gap is worth flagging, though it doesn’t prove bias on its own.
+results:
+- label: 3% capacity
+  metrics:
+  - value: 97.9%
+    label: audit precision
+  - value: 1.96×
+    label: fraud caught vs random audit
+  - value: 4,706
+    label: fraud claims caught
+  - value: '99'
+    label: legitimate claims audited
+  note: 4,805 claims audited · out-of-fold validation
+- label: 5% capacity
+  metrics:
+  - value: 96.8%
+    label: audit precision
+  - value: 1.93×
+    label: fraud caught vs random audit
+  - value: 7,754
+    label: fraud claims caught
+  - value: '254'
+    label: legitimate claims audited
+  note: 8,008 claims audited · out-of-fold validation
+- label: 7% capacity
+  metrics:
+  - value: 95.9%
+    label: audit precision
+  - value: 1.91×
+    label: fraud caught vs random audit
+  - value: 10,748
+    label: fraud claims caught
+  - value: '464'
+    label: legitimate claims audited
+  note: 11,212 claims audited · out-of-fold validation
