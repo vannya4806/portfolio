@@ -37,4 +37,11 @@ decisions:
   context: Plain accuracy or metrics built for NER.
   chose: Metrics that suit NER
   why: Entity types are imbalanced, so accuracy alone would be misleading.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '1'
+    label: CNN baseline every model was measured against
+  - value: '1'
+    label: co-authored paper
+  note: Research paper · co-authored

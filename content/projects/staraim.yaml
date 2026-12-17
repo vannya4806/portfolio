@@ -11,7 +11,13 @@ role: UI/UX Lead & Front-end Developer
 team: 4 people
 timeline: '2026'
 tools: Swift, SwiftUI, watchOS, Core Motion, Core Location, Figma
-links: []
+links:
+- label: Download on the App Store
+  url: https://apps.apple.com/id/app/staraim/id6833851071
+- label: View in Figma
+  url: https://www.figma.com/design/P0bE4KrGn7YO7TOKeVk9Wj/StarAim?node-id=84-959&p=f&t=tzVgG4ampuCq9ehy-0
+- label: Visit website
+  url: https://staraim.my.id/en
 whatIDid: In a team of four, I led UI/UX and developed part of the front end, through to the app's release on the App Store.
 steps:
 - title: Led the UI/UX
@@ -36,4 +42,13 @@ decisions:
   context: An uncalibrated compass points at the wrong star.
   chose: Required compass calibration before each session
   why: Pointing at the wrong star would mean showing the wrong information.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: Live
+    label: on the App Store
+  - value: ~3°
+    label: target pointing error after calibration
+  - value: 2 days
+    label: exhibited at the Talent Spark Exhibition
+  note: Apple Developer Academy final challenge

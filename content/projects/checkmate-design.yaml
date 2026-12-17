@@ -12,7 +12,9 @@ role: UI/UX Designer
 team: Solo
 timeline: '2026'
 tools: Sketch
-links: []
+links:
+- label: View in Sketch
+  url: https://www.sketch.com/s/21ad9be2-03f4-4cdc-a578-44bc57a44540/p/76C132B9-ECC0-425E-9A2C-9B73AEAE4857/canvas
 whatIDid: I designed the entire app independently in Sketch.
 steps:
 - title: Defined the target user
@@ -37,4 +39,11 @@ decisions:
   context: Too much information at once overwhelms beginners.
   chose: One idea per screen with clear feedback
   why: Less to process makes learning less intimidating.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '1'
+    label: designer, from user flow to final screens
+  - value: '6'
+    label: chess pieces, each taught step by step
+  note: Apple Developer Academy challenge · solo

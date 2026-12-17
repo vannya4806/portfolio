@@ -137,6 +137,9 @@ h1, h2, h3, p { margin: 0; }
 .metrics .val { font-family: var(--serif); font-size: 80px; line-height: 0.95; }
 .metrics > div:first-child .val { color: #f08a5d; }
 .metrics .lab { margin-top: 8px; font-size: 15px; color: #c9d6d1; }
+.result-links { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+.result-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--card); color: var(--ink); font-size: 15px; font-weight: 500; transition: background 200ms ease, color 200ms ease; }
+.result-links a:hover { background: var(--accent); color: var(--card); }
 .panel .note { margin-top: 28px; font-size: 14px; color: #b5c4be; }
 .next { margin-top: 50px; padding-bottom: 70px; }
 .next a { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding-top: 32px; border-top: 1px solid var(--border); }

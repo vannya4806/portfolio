@@ -37,4 +37,13 @@ decisions:
   context: One person, limited time.
   chose: Started from a template and an asset pack
   why: More time for the core gameplay systems.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '3'
+    label: 'layers per tile: floor, wall, decoration'
+  - value: '2'
+    label: 'game modes: build and play'
+  - value: '1'
+    label: developer, from design to code
+  note: Apple Developer Academy challenge · solo

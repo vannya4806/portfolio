@@ -37,4 +37,11 @@ decisions:
   context: Several sentiment models.
   chose: Compared them on the same metrics and kept the best
   why: The final choice is backed by evaluation, not preference.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '3'
+    label: 'pipeline stages owned: collection, preprocessing, modelling'
+  - value: '1'
+    label: sentiment model selected through evaluation
+  note: Team of two · MLOps and ML engineering

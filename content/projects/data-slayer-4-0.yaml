@@ -37,4 +37,11 @@ decisions:
   context: Small changes can help or hurt.
   chose: Iterated on preprocessing and settings, validating each change
   why: Only changes that improved results were kept.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: <3h
+    label: end-to-end pipeline runtime
+  - value: 100%
+    label: of the modelling, from video frames to predictions
+  note: Data Slayer 4.0 · Kaggle competition

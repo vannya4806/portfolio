@@ -44,7 +44,7 @@ export default async function ProjectPage({ params }: Params) {
           {project.caseLabel && <p className="case-label">{project.caseLabel}</p>}
           <h1>{project.title}</h1>
           {project.intro && <p className="intro">{project.intro}</p>}
-          {(facts.length > 0 || links.length > 0) && (
+          {facts.length > 0 && (
             <div className="facts">
               {facts.map((f) => (
                 <div key={f.k}>
@@ -52,18 +52,6 @@ export default async function ProjectPage({ params }: Params) {
                   <p className="v">{f.v}</p>
                 </div>
               ))}
-              {links.length > 0 && (
-                <div>
-                  <p className="k">{links.length === 1 ? "Code" : "Links"}</p>
-                  <p className="v">
-                    {links.map((l) => (
-                      <a key={l.url} href={l.url!} target="_blank" rel="noopener noreferrer">
-                        {l.label} ↗
-                      </a>
-                    ))}
-                  </p>
-                </div>
-              )}
             </div>
           )}
         </section>
@@ -120,7 +108,7 @@ export default async function ProjectPage({ params }: Params) {
 
         {project.results.length > 0 && (
           <section className="wrap results">
-            <Results results={project.results} />
+            <Results results={project.results} links={links.map((l) => ({ label: l.label, url: l.url! }))} />
           </section>
         )}
 

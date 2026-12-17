@@ -12,7 +12,9 @@ role: AI Engineer & Full-stack Developer
 team: ''
 timeline: August 2026
 tools: Python, Core ML, Swift, SwiftUI
-links: []
+links:
+- label: View on GitHub
+  url: https://github.com/vannya4806/NasiCare
 whatIDid: I trained the rice classification model and built the iOS app that runs it entirely on the device.
 steps:
 - title: Trained the classifier
@@ -37,4 +39,11 @@ decisions:
   context: Raw model output or a simple verdict.
   chose: A clear, simple verdict in the app
   why: Users need a quick decision, not raw model output.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '0'
+    label: 'server calls: inference runs fully on the phone'
+  - value: '1'
+    label: app combining the camera, model and verdict
+  note: Built for the MBG free meal program

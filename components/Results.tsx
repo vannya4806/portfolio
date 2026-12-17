@@ -8,7 +8,7 @@ type Result = {
   metrics: readonly { value: string; label: string }[];
 };
 
-export function Results({ results }: { results: readonly Result[] }) {
+export function Results({ results, links = [] }: { results: readonly Result[]; links?: readonly { label: string; url: string }[] }) {
   const [active, setActive] = useState(Math.min(1, results.length - 1));
   const current = results[active];
 
@@ -35,6 +35,15 @@ export function Results({ results }: { results: readonly Result[] }) {
         ))}
       </div>
       {current.note && <p className="note">{current.note}</p>}
+      {links.length > 0 && (
+        <div className="result-links">
+          {links.map((l) => (
+            <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
+              {l.label} ↗
+            </a>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

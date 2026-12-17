@@ -12,7 +12,9 @@ role: UI/UX Designer
 team: 2 people
 timeline: July 2026
 tools: Figma
-links: []
+links:
+- label: View in Figma
+  url: https://www.figma.com/design/WCC1RUGLZPZk3Y1DCZSRJ7/Lomba?node-id=0-1&t=yje1zq4upOoeUSQP-1
 whatIDid: I owned the complete UI/UX design, working alongside my teammate as project manager.
 steps:
 - title: Identified the pain point
@@ -37,4 +39,11 @@ decisions:
   context: Inconsistent screens feel unreliable.
   chose: A consistent, clean visual system
   why: Consistency makes an app feel dependable.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: 2nd
+    label: place, UI/UX competition
+  - value: 100%
+    label: of the UI/UX design
+  note: Pekan IT UNISKA 2026 · team of two

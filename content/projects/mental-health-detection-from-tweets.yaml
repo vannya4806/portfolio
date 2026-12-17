@@ -37,4 +37,11 @@ decisions:
   context: Overall accuracy or per-class detection.
   chose: Looked beyond accuracy to how well each class is detected
   why: For mental health, missing a real case matters more than overall accuracy.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: 3rd
+    label: place, national scientific writing competition
+  - value: 100%
+    label: of the code, from scraping to the trained model
+  note: KTI Gematik 2025 · team of two

@@ -37,4 +37,11 @@ decisions:
   context: Users have very different levels of tech experience.
   chose: Plain language and simple, familiar layouts
   why: The app has to work for users of every experience level.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: 2nd
+    label: place, Hology 8.0 scientific writing competition
+  - value: 100%
+    label: of the app's UI/UX design
+  note: KTI Hology 8.0 · team of two

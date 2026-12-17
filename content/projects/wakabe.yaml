@@ -12,7 +12,9 @@ role: Backend & Front-end Developer
 team: ''
 timeline: '2026'
 tools: Swift, Vapor, SwiftUI, REST API
-links: []
+links:
+- label: View backend on GitHub
+  url: https://github.com/buahbuahone/vapor
 whatIDid: 'I wrote all of the software outside the IoT device: the Vapor backend and the app front end. It was my first project with Vapor.'
 steps:
 - title: Built the backend
@@ -37,4 +39,11 @@ decisions:
   context: Hardware, server and app all meet in one flow.
   chose: Clear, simple endpoints for each part of the grading flow
   why: Issues are easier to trace when something goes wrong.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '2'
+    label: 'layers built: Vapor backend and iOS front end'
+  - value: 1st
+    label: project using Vapor, learned on the job
+  note: Exhibited at the Mid Year Learning Showcase, Apple Developer Academy @ BINUS

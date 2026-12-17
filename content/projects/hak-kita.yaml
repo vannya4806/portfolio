@@ -12,7 +12,9 @@ role: Project Manager
 team: 3 people
 timeline: '2026'
 tools: Figma, Notion, Google Workspace
-links: []
+links:
+- label: Visit the site
+  url: https://hak-kita.vercel.app
 whatIDid: As project manager, I wrote the proposal, defined the scope and kept the team on schedule.
 steps:
 - title: Wrote the proposal
@@ -37,4 +39,11 @@ decisions:
   context: Problems tend to surface late.
   chose: Broke the work into milestones and checked progress regularly
   why: Issues surface early instead of on the last day.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '4'
+    label: core features scoped in the proposal
+  - value: '3'
+    label: team members coordinated to the deadline
+  note: Web development competition · team of three

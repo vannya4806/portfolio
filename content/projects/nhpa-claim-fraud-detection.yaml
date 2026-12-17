@@ -13,7 +13,7 @@ team: 2 people
 timeline: June – July 2026
 tools: Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn
 links:
-- label: GitHub
+- label: View on GitHub
   url: https://github.com/vannya4806/DAC-2.0
 whatIDid: 'In a team of two, my teammate led exploratory analysis and data cleaning. I owned the modelling: feature engineering, model selection and the full evaluation.'
 steps:

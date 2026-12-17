@@ -108,7 +108,7 @@ export default config({
             label: fields.text({ label: "Label", description: "e.g. GitHub, Figma, App Store" }),
             url: fields.url({ label: "URL" }),
           }),
-          { label: "Case study: links", itemLabel: (p) => p.fields.label.value || "Link" }
+          { label: "Results: links (buttons)", itemLabel: (p) => p.fields.label.value || "Link" }
         ),
         whatIDid: fields.text({
           label: "What I did: intro",

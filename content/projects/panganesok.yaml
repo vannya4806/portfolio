@@ -12,7 +12,9 @@ role: ML Engineer
 team: 2 people
 timeline: '2026'
 tools: Python, pandas, NumPy, scikit-learn, Google Colab, HTML, CSS, JavaScript
-links: []
+links:
+- label: Open the demo
+  url: https://panganesok-web.vercel.app
 whatIDid: My teammate handled data collection, cleaning and analysis. I built the modelling pipeline, compared and evaluated the models, and developed the demo site.
 steps:
 - title: Built the forecasting pipeline
@@ -37,4 +39,13 @@ decisions:
   context: One view for everyone, or separate views.
   chose: Separate views for local government and residents
   why: Officials need detail to act, residents need a simple signal.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '6'
+    label: staple commodities forecast
+  - value: '2'
+    label: 'external signals: holidays and the rupiah rate'
+  - value: '2'
+    label: 'dedicated views: local government and residents'
+  note: ML Solution Challenge 2026 entry · team of two

@@ -37,4 +37,11 @@ decisions:
   context: Five developers in one codebase risk conflicts.
   chose: Split front-end work by screen or feature
   why: Everyone could work in parallel without merge conflicts.
-results: []
+results:
+- label: Outcome
+  metrics:
+  - value: '5'
+    label: developers building screens in parallel
+  - value: '1'
+    label: shared SwiftUI component set
+  note: Apple Developer Academy challenge · team of five
