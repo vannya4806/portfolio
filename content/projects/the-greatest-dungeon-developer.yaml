@@ -12,7 +12,9 @@ role: Solo developer
 team: Solo
 timeline: '2026'
 tools: Unity, C#, NavMesh, URP
-links: []
+links:
+- label: Watch the demo
+  url: https://youtu.be/Lq4YJhOPOuw?si=QjVDrOtsHHoPPw7o
 whatIDid: I designed and developed the entire game on my own, with most of the work in Unity scripting.
 steps:
 - title: Built the placement system

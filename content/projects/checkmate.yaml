@@ -12,7 +12,9 @@ role: UI/UX & Front-end Developer
 team: 5 people
 timeline: '2026'
 tools: Swift, SwiftUI, Figma
-links: []
+links:
+- label: View in Figma
+  url: https://www.figma.com/design/IoKkCVuuHHDTpqKWw4Lzmg/Untitled?node-id=0-1&t=vzQkWHdKTgxhoHtv-1
 whatIDid: In a team of five, I designed the UI and developed the front end.
 steps:
 - title: Designed the UI
