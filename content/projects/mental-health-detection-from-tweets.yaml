@@ -2,6 +2,7 @@ title: Mental Health Detection from Tweets
 published: true
 order: 60
 category: ai
+pdCategory: ai
 kind: NLP · KTI
 year: '2025'
 summary: Developed an end-to-end pipeline that detects mental health signals in tweets, from data collection to model training.

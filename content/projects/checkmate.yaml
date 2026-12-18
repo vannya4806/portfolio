@@ -2,6 +2,7 @@ title: Checkmate
 published: true
 order: 110
 category: software
+pdCategory: product
 kind: iOS
 year: '2026'
 summary: Designed the interface and built the SwiftUI front end for an iOS app that teaches chess to beginners.

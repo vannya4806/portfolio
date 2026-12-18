@@ -2,6 +2,7 @@ title: WaKaBe
 published: true
 order: 80
 category: software
+pdCategory: other
 kind: IoT · Backend
 year: '2026'
 summary: Built the Vapor backend and iOS front end for an IoT citrus-grading device.

@@ -48,6 +48,18 @@ export default config({
           directory: "public/files",
           publicPath: "/files/",
         }),
+        pdStatus: fields.text({
+          label: "Product Design page: status line",
+          description: "Shown on /product-design. Leave empty to use the main status line.",
+        }),
+        pdHeadline: fields.text({ label: "Product Design page: headline" }),
+        pdBio: fields.text({ label: "Product Design page: bio", multiline: true }),
+        pdCv: fields.file({
+          label: "Product Design page: CV (PDF)",
+          description: "Leave empty to use the main CV.",
+          directory: "public/files",
+          publicPath: "/files/",
+        }),
         contactHeading: fields.text({ label: "Contact heading", defaultValue: "Contact Me" }),
         contactText: fields.text({ label: "Contact text", multiline: true }),
         siteUrl: fields.url({
@@ -80,6 +92,15 @@ export default config({
             { label: "Other", value: "other" },
           ],
           defaultValue: "ai",
+        }),
+        pdCategory: fields.select({
+          label: "Filter category on the Product Design page",
+          options: [
+            { label: "Product Designer", value: "product" },
+            { label: "AI Engineer", value: "ai" },
+            { label: "Others", value: "other" },
+          ],
+          defaultValue: "other",
         }),
         kind: fields.text({ label: "Type label", description: "e.g. Machine learning, iOS, UI/UX design" }),
         year: fields.text({ label: "Year" }),

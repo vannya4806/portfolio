@@ -2,6 +2,7 @@ title: StarAim
 published: true
 order: 100
 category: software
+pdCategory: product
 kind: watchOS
 year: '2026'
 summary: Led UI/UX and front-end development for an Apple Watch astronomy app, released on the App Store.

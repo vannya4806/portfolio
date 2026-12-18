@@ -2,6 +2,7 @@ title: Data Slayer 4.0
 published: true
 order: 70
 category: ai
+pdCategory: ai
 kind: Computer vision
 year: '2026'
 summary: Developed a computer vision model that detects exam cheating in video footage.

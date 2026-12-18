@@ -2,6 +2,7 @@ title: Bioner
 published: true
 order: 40
 category: ai
+pdCategory: ai
 kind: NLP
 year: '2025'
 summary: Developed the CNN baseline for a comparison of biology NER models and co-authored the paper.

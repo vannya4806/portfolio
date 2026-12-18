@@ -2,6 +2,7 @@ title: Sentiment Analysis on Universitas Brawijaya
 published: true
 order: 50
 category: ai
+pdCategory: ai
 kind: NLP
 year: '2025'
 summary: Built an end-to-end sentiment analysis pipeline on tweets about Universitas Brawijaya, from data collection to results.

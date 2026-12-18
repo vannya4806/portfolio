@@ -13,14 +13,16 @@ export type CardProject = {
   award: string;
 };
 
-const FILTERS = [
+export type Filter = { id: string; label: string };
+
+const FILTERS: Filter[] = [
   { id: "all", label: "All" },
   { id: "ai", label: "AI/ML" },
   { id: "software", label: "Software Development" },
   { id: "other", label: "Other" },
 ];
 
-export function ProjectGrid({ projects }: { projects: CardProject[] }) {
+export function ProjectGrid({ projects, filters = FILTERS }: { projects: CardProject[]; filters?: Filter[] }) {
   const [filter, setFilter] = useState("all");
   const shown = projects.filter((p) => filter === "all" || p.category === filter);
 
@@ -29,7 +31,7 @@ export function ProjectGrid({ projects }: { projects: CardProject[] }) {
       <div className="section-head">
         <h2>Projects</h2>
         <div className="filters" role="group" aria-label="Filter projects">
-          {FILTERS.map((f) => (
+          {filters.map((f) => (
             <button
               key={f.id}
               type="button"

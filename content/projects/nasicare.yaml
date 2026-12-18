@@ -2,6 +2,7 @@ title: NasiCare
 published: true
 order: 30
 category: ai
+pdCategory: ai
 kind: Edge AI
 year: '2026'
 summary: Trained a rice-safety classifier and deployed it on-device in an iOS app.

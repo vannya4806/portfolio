@@ -2,6 +2,7 @@ title: NHPA Claim Fraud Detection
 published: true
 order: 10
 category: ai
+pdCategory: ai
 kind: Machine learning
 year: '2026'
 summary: 'Owned the modelling for a fraud-risk ranking of health insurance claims: feature engineering, model selection and evaluation.'

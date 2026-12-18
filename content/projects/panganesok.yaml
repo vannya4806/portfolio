@@ -2,6 +2,7 @@ title: PanganEsok
 published: true
 order: 20
 category: ai
+pdCategory: ai
 kind: Forecasting
 year: '2026'
 summary: Built a forecasting pipeline that flags food price surges early, with a demo site for local governments and residents.
